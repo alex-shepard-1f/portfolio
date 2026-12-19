@@ -44,5 +44,7 @@ I summarized the paper’s arguments and made them more accessible by using plai
 
 This work takes a study and communicates it to a wider audience in a different medium, in this case a Tumblr-style blog post. I think the suggestion of a reviewer to move this to an external blog post might indeed be good for getting more people to read it. However, I rejected it due to this adapted format needing a hook to catch people’s attention, which I am not sure I could do in this case without sacrificing the integrity of the post.
 
+In the revision process, I added image captions and replaced one of the photos with a similar one that better depicts the nesting site I was trying to show. I originally hadn't planned to replace that photo, but revisiting them made me rethink my choice there, leading to an improvement.
+
 #### Summary
 I’d like to not only contribute to/produce more science literature, but to also communicate science to the general public and groups particularly affected by it. Anecdotally, I’ve found that people often have little knowledge about groups such as insects, or have never stopped to think about or appreciate them, seeing them instead as pests. I would like to increase people’s appreciation for insects and wildlife in general and encourage them to take actions beneficial to both humans and wildlife. As my understanding is that public awareness and perception is a huge factor in conservation, the lack of appreciation is a problem.
