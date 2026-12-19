@@ -17,14 +17,14 @@ As demonstrated by the works shown here, I am solidifying my sense of self and s
 
 I’d like to investigate the feasibility of communicating topics like taxonomy and nomenclature to a broader audience, as I have particular interest in these, and I feel like many people are discouraged by the frequent use of scientific names in Latin. Communicating some of this information, such as the sheer number of species of beetle, or the estimated economic value of pollinating insects, may give people a new appreciation for these often-overlooked animals.
 
-### Exhibit 1
+#### Exhibit 1
 ["Seeing Belonging" (PDF)](./pdf/exhibit-1.pdf)
 
 In this work, I chose to center myself by making my face the focus of the collage. This is in contrast to what I feel is a tendency to center the work and research of many scientists, leaving out details about the researchers themselves. Not only does the collage show myself, but it also shows some of my interests, insects and nature.
 
 I related to the child’s drawing of the polar bear in Turner (2016), where the child was asked to draw their career aspirations. I too feel that I may not picture myself in my career aspirations, so I deliberately built a sense of identity in an attempt to counter this.
 
-### Exhibit 2
+#### Exhibit 2
 ["Reading Science Carefully" - Scientific Précis (PDF)](./pdf/exhibit-2.pdf)
 
 ![Marleyimyia xylocopae, a black and yellow bee fly that resembles a carpenter bee.](./img/Marleyimyia_xylocopae.webp)
@@ -39,7 +39,7 @@ The précis looks at both purposes of the paper. However, it is unable to get a 
 
 I summarized the paper’s arguments and made them more accessible by using plainer language that still communicates the point. I could have summarized and explained further, though I felt constrained by the word limit and the feeling that I needed to include some details of the more technical arguments.
 
-### Exhibit 3
+#### Exhibit 3
 ["Translating and Revising Science" (PDF)](./pdf/exhibit-3.pdf)
 
 This work takes a study and communicates it to a wider audience in a different medium, in this case a Tumblr-style blog post. I think the suggestion of a reviewer to move this to an external blog post might indeed be good for getting more people to read it. However, I rejected it due to this adapted format needing a hook to catch people’s attention, which I am not sure I could do in this case without sacrificing the integrity of the post.
