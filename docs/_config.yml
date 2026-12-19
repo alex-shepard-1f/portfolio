@@ -21,7 +21,7 @@
 title: Alex Shepard
 email: pshepard@terpmail.umd.edu
 description: >- # this means to ignore newlines until "baseurl:"
-  E-portfolio
+  ENGL390 Assignment 5 - E-Portfolio | December 18, 2026
 baseurl: "/portfolio" # the subpath of your site, e.g. /blog
 url: "" # the base hostname & protocol for your site, e.g. http://example.com
 # twitter_username: jekyllrb
